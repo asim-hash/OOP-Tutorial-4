@@ -1,0 +1,56 @@
+=== Section A: Java & OOP Foundations ===
+[9780132350884] Clean Code by Robert Martin — Rs 850.00 (Available) [Total Books: 4]
+[9780134685991] Effective Java by Joshua Bloch — Rs 950.00 (Available) [Total Books: 4]
+[9780201633610] Design Patterns by Erich Gamma — Rs 780.00 (Available) [Total Books: 4]
+[9780201485677] Refactoring by Martin Fowler — Rs 820.00 (Available) [Total Books: 4]
+Total books created: 4
+
+=== Section B: Inheritance & Interfaces ===
+[9780132350884] Clean Code by Robert Martin — Rs 850.00 (Available) [Total Books: 6]
+  Lending period: 14 days
+Renewing book by 7 day(s).
+  Renewed (extra 7 days). New lending period: 14 days
+
+[9780000000011] Java Magazine by Jan 2024 — Rs 120.00 (Available) [Issue #24]
+  Lending period: 7 days
+
+[9780000000022] Inception by Christopher Nolan — Rs 250.00 (Available) [Duration: 148 min]
+  Lending period: 5 days
+Renewing DVD by 7 day(s).
+  Renewed (extra 7 days). New lending period: 5 days
+
+[9780134685991] Effective Java by Joshua Bloch — Rs 950.00 (Available) [Total Books: 6]
+  Lending period: 14 days
+Renewing book by 7 day(s).
+  Renewed (extra 7 days). New lending period: 14 days
+
+
+=== Section C: Exception Handling & Packages ===
+Borrowed: Clean Code
+Transaction processed for: Clean Code
+Error: Sorry, "Clean Code" is currently unavailable.
+Transaction processed for: Clean Code
+Returned (on time): Clean Code
+Transaction processed for: Clean Code
+Error: Item "Clean Code" is returned 3 day(s) late.
+Transaction processed for: Clean Code
+Borrowed Magazine: Java Magazine
+Returned Magazine: Java Magazine
+Borrowed DVD: Inception
+Returned DVD: Inception
+
+=== Section D: Strings ===
+Member ID for "Aarav Shrestha": AARSH801
+Member ID for "John": JOHJO864
+Member ID for "  alice   cooper  ": ALICO749
+ISBN "9780132350884" valid? true
+ISBN "0780132350884" valid? false
+ISBN "978013235088" valid? false
+ISBN "97801323508a4" valid? false
+ISBN "97801323508845" valid? false
+
+Catalogue Report (filtered by 'java'):
+=== Library Catalogue ===
+- Java Magazine (Available)
+- Effective Java (Available)
+==========================
